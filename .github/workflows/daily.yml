@@ -31,7 +31,8 @@ jobs:
           import json
           from pathlib import Path
           try:
-              fresh = json.loads(Path("docs/latest.json").read_text())["date"] == local.date().isoformat()
+              data = json.loads(Path("docs/latest.json").read_text())
+              fresh = data["date"] == local.date().isoformat() and data.get("schema") == 2
           except Exception:
               fresh = False
           allowed = os.environ["TRIGGER"] == "workflow_dispatch" or ((local.hour, local.minute) >= (8, 30) and not fresh)
@@ -47,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/latest.json docs/archive/ docs/archive-index.json
+          git add docs/latest.json docs/archive/ docs/archive-index.json docs/technology-state.json
           git diff --cached --quiet || (git commit -m "Actualizar noticias del parking" && git push)
       - name: Verificar publicación pública
         if: always()
@@ -64,7 +65,7 @@ jobs:
                   url = "https://yonels.github.io/observatorio-parking/latest.json?v=" + str(time.time_ns())
                   with urllib.request.urlopen(url, timeout=20) as response:
                       data = json.load(response)
-                  if data["date"] == local.date().isoformat():
+                  if data["date"] == local.date().isoformat() and data.get("schema") == 2:
                       print("Publicación pública verificada", data["generated_at"])
                       raise SystemExit(0)
               except Exception as exc:
