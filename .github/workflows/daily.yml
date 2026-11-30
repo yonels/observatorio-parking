@@ -2,7 +2,8 @@ name: Actualizar observatorio
 on:
   schedule:
     # Chile 08:30 en horario de verano / invierno, respectivamente.
-    - cron: '30 11,12 * * *'
+    - cron: '30,45 11,12 * * *'
+    - cron: '0,15 12,13 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,7 +28,13 @@ jobs:
           from zoneinfo import ZoneInfo
           import os
           local = datetime.now(ZoneInfo("America/Santiago"))
-          allowed = os.environ["TRIGGER"] == "workflow_dispatch" or (local.hour == 8 and local.minute >= 30)
+          import json
+          from pathlib import Path
+          try:
+              fresh = json.loads(Path("docs/latest.json").read_text())["date"] == local.date().isoformat()
+          except Exception:
+              fresh = False
+          allowed = os.environ["TRIGGER"] == "workflow_dispatch" or ((local.hour, local.minute) >= (8, 30) and not fresh)
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write("should_run=" + str(allowed).lower() + "\n")
           print("Hora Santiago:", local, "Ejecutar:", allowed)
@@ -42,3 +49,26 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/latest.json docs/archive/ docs/archive-index.json
           git diff --cached --quiet || (git commit -m "Actualizar noticias del parking" && git push)
+      - name: Verificar publicación pública
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, time, urllib.request
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          local = datetime.now(ZoneInfo("America/Santiago"))
+          if (local.hour, local.minute) < (8, 30):
+              raise SystemExit(0)
+          for attempt in range(6):
+              try:
+                  url = "https://yonels.github.io/observatorio-parking/latest.json?v=" + str(time.time_ns())
+                  with urllib.request.urlopen(url, timeout=20) as response:
+                      data = json.load(response)
+                  if data["date"] == local.date().isoformat():
+                      print("Publicación pública verificada", data["generated_at"])
+                      raise SystemExit(0)
+              except Exception as exc:
+                  print(exc)
+              time.sleep(30)
+          raise SystemExit("::error::El informe público no está actualizado")
+          PY
