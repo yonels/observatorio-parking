@@ -35,6 +35,7 @@ def company_for(title):
         return "Scheidt & Bachmann (S&B)"
     return None
 
+successful_sources = 0
 seen = set()
 items = []
 for q in queries:
@@ -45,6 +46,7 @@ for q in queries:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=20) as response:
             tree = ET.fromstring(response.read())
+        successful_sources += 1
         for item in tree.findall("./channel/item"):
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
@@ -63,6 +65,8 @@ for q in queries:
                          "source": source.text if source is not None and source.text else "Fuente externa", "company": company_for(title)})
     except Exception as exc:
         print("Aviso fuente RSS:", str(exc)[:160])
+if successful_sources == 0:
+    raise RuntimeError("Todas las consultas RSS fallaron; se conserva el informe anterior")
 items = sorted(items, key=lambda x: x["published"], reverse=True)
 # Reservar espacio para el seguimiento de proveedores estratégicos, sin eliminar las noticias generales.
 priority = [x for x in items if x["company"]]
@@ -71,6 +75,8 @@ items = priority[:20] + general[:30]
 report = {
     "date": today.isoformat(), "generated_at": now.isoformat(), "timezone": "America/Santiago",
     "items": items,
+    "source_queries_ok": successful_sources,
+    "source_queries_total": len(queries),
     "monitored_companies": ["SKIDATA", "AMANO", "Scheidt & Bachmann (S&B)"],
     "note": "Titulares extraídos de RSS; la fecha y el contenido no se han verificado independientemente."
 }
