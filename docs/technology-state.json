@@ -1313,6 +1313,19 @@
       "detected": "2026-11-30",
       "status": "Referencia inicial; fecha de lanzamiento desconocida",
       "recommendation": "Evaluar barreras y control de acceso frente a las capacidades actuales de ParkFacil."
+    },
+    "64ca2321af6da6a3bef2df6d79f6d5cd84805914d72d90e35752e5bb8d00e585": {
+      "company": "HUB Parking",
+      "title": "Booking Platform",
+      "url": "https://www.hubparking.com/pre-booking-platform/",
+      "source": "HUB Parking",
+      "category": "Software",
+      "topic": "Integraciones y plataformas",
+      "segment": "Ambos",
+      "published": null,
+      "detected": "2026-12-01",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar integraciones y plataformas frente a las capacidades actuales de ParkFacil."
     }
   }
 }
