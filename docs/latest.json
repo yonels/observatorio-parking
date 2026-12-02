@@ -1,22 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T08:37:44.766727-03:00",
-  "items": [
-    {
-      "company": "HUB Parking",
-      "title": "Booking Platform",
-      "url": "https://www.hubparking.com/pre-booking-platform/",
-      "source": "HUB Parking",
-      "category": "Software",
-      "topic": "Integraciones y plataformas",
-      "segment": "Ambos",
-      "published": null,
-      "detected": "2026-12-01",
-      "status": "Referencia nueva detectada; lanzamiento no confirmado",
-      "recommendation": "Evaluar integraciones y plataformas frente a las capacidades actuales de ParkFacil."
-    }
-  ],
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:38:20.697155-03:00",
+  "items": [],
   "coverage": [
     {
       "company": "SKIDATA",
