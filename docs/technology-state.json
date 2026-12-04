@@ -1326,6 +1326,19 @@
       "detected": "2026-12-01",
       "status": "Referencia nueva detectada; lanzamiento no confirmado",
       "recommendation": "Evaluar integraciones y plataformas frente a las capacidades actuales de ParkFacil."
+    },
+    "844d8501775ceb3dca0fe1daf69d38c6ed04559743b41528ad2ad27ee96fa339": {
+      "company": "HUB Parking",
+      "title": "Next Apr 6 PTE World 2027 (Passenger Terminal Expo)",
+      "url": "https://www.hubparking.com/exhibitions-events/pte-world-2027-passenger-terminal-expo/",
+      "source": "HUB Parking",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-04",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
     }
   }
 }

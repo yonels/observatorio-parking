@@ -1,8 +1,22 @@
 {
   "schema": 2,
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T08:38:45.825954-03:00",
-  "items": [],
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:33:46.561640-03:00",
+  "items": [
+    {
+      "company": "HUB Parking",
+      "title": "Next Apr 6 PTE World 2027 (Passenger Terminal Expo)",
+      "url": "https://www.hubparking.com/exhibitions-events/pte-world-2027-passenger-terminal-expo/",
+      "source": "HUB Parking",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-04",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
+    }
+  ],
   "coverage": [
     {
       "company": "SKIDATA",
@@ -29,7 +43,7 @@
       "company": "HUB Parking",
       "url": "https://www.hubparking.com/",
       "ok": true,
-      "matches": 6,
+      "matches": 7,
       "error": null
     },
     {
@@ -105,9 +119,9 @@
     {
       "company": "NICE",
       "url": "https://www.niceforyou.com/",
-      "ok": true,
-      "matches": 3,
-      "error": null
+      "ok": false,
+      "matches": 0,
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "monitored_companies": [
