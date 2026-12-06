@@ -1,0 +1,131 @@
+{
+  "schema": 2,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:33:17.181779-03:00",
+  "items": [],
+  "coverage": [
+    {
+      "company": "SKIDATA",
+      "url": "https://www.skidata.com/",
+      "ok": true,
+      "matches": 25,
+      "error": null
+    },
+    {
+      "company": "AMANO",
+      "url": "https://www.amanomcgann.com/",
+      "ok": true,
+      "matches": 8,
+      "error": null
+    },
+    {
+      "company": "Scheidt & Bachmann",
+      "url": "https://www.scheidt-bachmann.de/",
+      "ok": true,
+      "matches": 9,
+      "error": null
+    },
+    {
+      "company": "HUB Parking",
+      "url": "https://www.hubparking.com/",
+      "ok": true,
+      "matches": 7,
+      "error": null
+    },
+    {
+      "company": "TIBA",
+      "url": "https://www.tibaparking.com/",
+      "ok": true,
+      "matches": 1,
+      "error": null
+    },
+    {
+      "company": "DESIGNA",
+      "url": "https://www.designa.com/",
+      "ok": true,
+      "matches": 16,
+      "error": null
+    },
+    {
+      "company": "CAME Parkare",
+      "url": "https://www.cameparkare.com/",
+      "ok": true,
+      "matches": 0,
+      "error": null
+    },
+    {
+      "company": "Flowbird",
+      "url": "https://www.flowbird.group/",
+      "ok": true,
+      "matches": 10,
+      "error": null
+    },
+    {
+      "company": "EasyPark",
+      "url": "https://www.easyparkgroup.com/",
+      "ok": false,
+      "matches": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "ParkMobile",
+      "url": "https://parkmobile.io/",
+      "ok": true,
+      "matches": 3,
+      "error": null
+    },
+    {
+      "company": "FLASH",
+      "url": "https://www.flashparking.com/",
+      "ok": false,
+      "matches": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "ParkHelp",
+      "url": "https://www.parkhelp.com/",
+      "ok": true,
+      "matches": 15,
+      "error": null
+    },
+    {
+      "company": "Hikvision",
+      "url": "https://www.hikvision.com/",
+      "ok": true,
+      "matches": 0,
+      "error": null
+    },
+    {
+      "company": "KEYTOP",
+      "url": "https://www.ikeytop.com/",
+      "ok": true,
+      "matches": 5,
+      "error": null
+    },
+    {
+      "company": "NICE",
+      "url": "https://www.niceforyou.com/",
+      "ok": true,
+      "matches": 3,
+      "error": null
+    }
+  ],
+  "monitored_companies": [
+    "SKIDATA",
+    "AMANO",
+    "Scheidt & Bachmann",
+    "HUB Parking",
+    "TIBA",
+    "DESIGNA",
+    "CAME Parkare",
+    "Flowbird",
+    "EasyPark",
+    "ParkMobile",
+    "FLASH",
+    "ParkHelp",
+    "Hikvision",
+    "KEYTOP",
+    "NICE"
+  ],
+  "note": "Seguimiento de enlaces tecnológicos en sitios oficiales. No equivale a una confirmación de lanzamiento; no se consultan aún todas las páginas internas ni se usa IA."
+}
