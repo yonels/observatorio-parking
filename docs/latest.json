@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T08:33:17.181779-03:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:33:49.985803-03:00",
   "items": [],
   "coverage": [
     {
@@ -56,9 +56,9 @@
     {
       "company": "Flowbird",
       "url": "https://www.flowbird.group/",
-      "ok": true,
-      "matches": 10,
-      "error": null
+      "ok": false,
+      "matches": 0,
+      "error": "<urlopen error timed out>"
     },
     {
       "company": "EasyPark",
