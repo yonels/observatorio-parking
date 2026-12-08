@@ -1339,6 +1339,32 @@
       "detected": "2026-12-04",
       "status": "Referencia nueva detectada; lanzamiento no confirmado",
       "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
+    },
+    "ba2310c10cc7c3db16836bbedfa355240b1b814a7646f227f67d3b298a197a9e": {
+      "company": "Scheidt & Bachmann",
+      "title": "Erster All-in-One-Servicekiosk für Arriva in Oosterhout, NL installiert",
+      "url": "https://www.scheidt-bachmann.de/de/artikel/erster-all-in-one-servicekiosk-fuer-arriva-installiert",
+      "source": "Scheidt & Bachmann",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-08",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
+    },
+    "bcaae7722e4efc10ff054b51de784e6868d767d73e4defffd05bc70c3ec8c37f": {
+      "company": "Scheidt & Bachmann",
+      "title": "Weiterlesen",
+      "url": "https://www.scheidt-bachmann.de/de/artikel/erster-all-in-one-servicekiosk-fuer-arriva-installiert",
+      "source": "Scheidt & Bachmann",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-08",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
     }
   }
 }

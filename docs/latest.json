@@ -1,8 +1,35 @@
 {
   "schema": 2,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:33:49.985803-03:00",
-  "items": [],
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:33:39.074570-03:00",
+  "items": [
+    {
+      "company": "Scheidt & Bachmann",
+      "title": "Erster All-in-One-Servicekiosk für Arriva in Oosterhout, NL installiert",
+      "url": "https://www.scheidt-bachmann.de/de/artikel/erster-all-in-one-servicekiosk-fuer-arriva-installiert",
+      "source": "Scheidt & Bachmann",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-08",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
+    },
+    {
+      "company": "Scheidt & Bachmann",
+      "title": "Weiterlesen",
+      "url": "https://www.scheidt-bachmann.de/de/artikel/erster-all-in-one-servicekiosk-fuer-arriva-installiert",
+      "source": "Scheidt & Bachmann",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-08",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
+    }
+  ],
   "coverage": [
     {
       "company": "SKIDATA",
@@ -22,7 +49,7 @@
       "company": "Scheidt & Bachmann",
       "url": "https://www.scheidt-bachmann.de/",
       "ok": true,
-      "matches": 9,
+      "matches": 11,
       "error": null
     },
     {
@@ -56,9 +83,9 @@
     {
       "company": "Flowbird",
       "url": "https://www.flowbird.group/",
-      "ok": false,
-      "matches": 0,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "matches": 10,
+      "error": null
     },
     {
       "company": "EasyPark",
