@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T08:33:25.495524-03:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:33:26.811930-03:00",
   "items": [],
   "coverage": [
     {
@@ -15,21 +15,21 @@
       "company": "AMANO",
       "url": "https://www.amanomcgann.com/",
       "ok": true,
-      "matches": 0,
+      "matches": 8,
       "error": null
     },
     {
       "company": "Scheidt & Bachmann",
       "url": "https://www.scheidt-bachmann.de/",
       "ok": true,
-      "matches": 11,
+      "matches": 9,
       "error": null
     },
     {
       "company": "HUB Parking",
       "url": "https://www.hubparking.com/",
       "ok": true,
-      "matches": 0,
+      "matches": 7,
       "error": null
     },
     {
@@ -56,9 +56,9 @@
     {
       "company": "Flowbird",
       "url": "https://www.flowbird.group/",
-      "ok": false,
-      "matches": 0,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "matches": 10,
+      "error": null
     },
     {
       "company": "EasyPark",
@@ -105,9 +105,9 @@
     {
       "company": "NICE",
       "url": "https://www.niceforyou.com/",
-      "ok": false,
-      "matches": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "matches": 3,
+      "error": null
     }
   ],
   "monitored_companies": [
