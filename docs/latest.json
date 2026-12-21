@@ -1,14 +1,28 @@
 {
   "schema": 2,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T08:33:09.031776-03:00",
-  "items": [],
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T08:33:23.130233-03:00",
+  "items": [
+    {
+      "company": "SKIDATA",
+      "title": "Why Marine Access Starts with Parking Read More",
+      "url": "https://www.skidata.com/skidata-blog/marina-cruise-terminal-parking-and-access-systems",
+      "source": "SKIDATA",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-21",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
+    }
+  ],
   "coverage": [
     {
       "company": "SKIDATA",
       "url": "https://www.skidata.com/",
       "ok": true,
-      "matches": 25,
+      "matches": 26,
       "error": null
     },
     {
