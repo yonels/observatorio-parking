@@ -1378,6 +1378,45 @@
       "detected": "2026-12-21",
       "status": "Referencia nueva detectada; lanzamiento no confirmado",
       "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
+    },
+    "76f74c3fd109b9d73e831859aaa84358c38516bbd48a51f9223b2a89f1ffc556": {
+      "company": "SKIDATA",
+      "title": "Mobility Suite Platform",
+      "url": "https://www.skidata.com/solutions/mobility-parking/parking-solution-subscription",
+      "source": "SKIDATA",
+      "category": "Software",
+      "topic": "Integraciones y plataformas",
+      "segment": "Ambos",
+      "published": null,
+      "detected": "2026-12-23",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar integraciones y plataformas frente a las capacidades actuales de ParkFacil."
+    },
+    "04c570f3c7b1c38bb43586fe7664df30a4dcf4bdfe481239049beba6faac62d7": {
+      "company": "SKIDATA",
+      "title": "Mobility Suite Add-Ons",
+      "url": "https://www.skidata.com/solutions/mobility-parking/mobility-suite-as-a-service-msaas-hybrid-parking-software-platform",
+      "source": "SKIDATA",
+      "category": "Software",
+      "topic": "Integraciones y plataformas",
+      "segment": "Ambos",
+      "published": null,
+      "detected": "2026-12-23",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar integraciones y plataformas frente a las capacidades actuales de ParkFacil."
+    },
+    "da61577e8faa4ae58f6e3a6f3f9fdd6dd3f16f764e98b8b6e9696bfe94ca9733": {
+      "company": "SKIDATA",
+      "title": "Payment Devices",
+      "url": "https://www.skidata.com/mobility-parking/parking-payment-kiosks-automated-pay-stations",
+      "source": "SKIDATA",
+      "category": "Hardware",
+      "topic": "Terminales y lectores",
+      "segment": "Off Street",
+      "published": null,
+      "detected": "2026-12-23",
+      "status": "Referencia nueva detectada; lanzamiento no confirmado",
+      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
     }
   }
 }
