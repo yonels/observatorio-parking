@@ -1,48 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T08:33:16.631697-03:00",
-  "items": [
-    {
-      "company": "SKIDATA",
-      "title": "Mobility Suite Platform",
-      "url": "https://www.skidata.com/solutions/mobility-parking/parking-solution-subscription",
-      "source": "SKIDATA",
-      "category": "Software",
-      "topic": "Integraciones y plataformas",
-      "segment": "Ambos",
-      "published": null,
-      "detected": "2026-12-23",
-      "status": "Referencia nueva detectada; lanzamiento no confirmado",
-      "recommendation": "Evaluar integraciones y plataformas frente a las capacidades actuales de ParkFacil."
-    },
-    {
-      "company": "SKIDATA",
-      "title": "Mobility Suite Add-Ons",
-      "url": "https://www.skidata.com/solutions/mobility-parking/mobility-suite-as-a-service-msaas-hybrid-parking-software-platform",
-      "source": "SKIDATA",
-      "category": "Software",
-      "topic": "Integraciones y plataformas",
-      "segment": "Ambos",
-      "published": null,
-      "detected": "2026-12-23",
-      "status": "Referencia nueva detectada; lanzamiento no confirmado",
-      "recommendation": "Evaluar integraciones y plataformas frente a las capacidades actuales de ParkFacil."
-    },
-    {
-      "company": "SKIDATA",
-      "title": "Payment Devices",
-      "url": "https://www.skidata.com/mobility-parking/parking-payment-kiosks-automated-pay-stations",
-      "source": "SKIDATA",
-      "category": "Hardware",
-      "topic": "Terminales y lectores",
-      "segment": "Off Street",
-      "published": null,
-      "detected": "2026-12-23",
-      "status": "Referencia nueva detectada; lanzamiento no confirmado",
-      "recommendation": "Evaluar terminales y lectores frente a las capacidades actuales de ParkFacil."
-    }
-  ],
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T08:33:22.154426-03:00",
+  "items": [],
   "coverage": [
     {
       "company": "SKIDATA",
